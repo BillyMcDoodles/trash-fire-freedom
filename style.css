@@ -414,3 +414,9 @@ footer::before {
 main section {
   animation: riseFromAshes 1.2s ease-out both;
 }
+
+/* FOOTER TEXT SCOOCH */
+
+footer p {
+  margin-left: 30px;
+}
