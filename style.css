@@ -267,7 +267,19 @@ main h2 {
 }
 
 .site-logo img {
+  display: block;
   width: 180px;
   max-width: 100%;
   height: auto;
+
+  filter: drop-shadow(0 0 8px rgba(240, 120, 53, 0.35));
+
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+}
+
+.site-logo img:hover {
+  filter: drop-shadow(0 0 18px rgba(240, 120, 53, 0.8));
+  transform: scale(1.05);
 }
