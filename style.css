@@ -396,3 +396,21 @@ footer::before {
 
   box-shadow: 0 0 12px rgba(215, 71, 38, 0.25);
 }
+
+/* RISING FROM THE ASHES */
+
+@keyframes riseFromAshes {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main section {
+  animation: riseFromAshes 1.2s ease-out both;
+}
