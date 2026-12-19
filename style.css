@@ -265,3 +265,9 @@ footer {
 main h2 {
   animation: firelight 4s ease-in-out infinite;
 }
+
+.site-logo img {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
