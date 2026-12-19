@@ -82,7 +82,14 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--ember);
+  color: #ff9a52;
+
+  text-shadow:
+    0 0 6px rgba(255, 120, 50, 0.9),
+    0 0 14px rgba(255, 80, 30, 0.7),
+    0 0 28px rgba(255, 60, 20, 0.4);
+
+  transform: translateY(-2px);
 }
 
 /* MAIN AREA */
