@@ -186,7 +186,13 @@ main section a {
 main section a:hover {
   background: var(--fire);
   color: white;
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 0 12px rgba(240, 120, 53, 0.6),
+    0 0 28px rgba(215, 71, 38, 0.35);
+
+  border-color: var(--ember);
 }
 
 /* FOOTER */
