@@ -454,3 +454,10 @@ footer p {
 .about-intro {
   margin-top: -200px;
 }
+
+/* ABOUT PAGE FOOTER FIX */
+
+body:has(.about-intro) footer p {
+  margin-left: 0;
+  text-align: center;
+}
