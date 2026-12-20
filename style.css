@@ -437,14 +437,14 @@ footer p {
 }
 
 .founder-card {
-  width: 120px;
+  width: 100px;
   text-align: center;
 }
 
 .founder-card img {
   display: block;
   width: 100%;
-  height: 170px;
+  height: 150px;
   object-fit: cover;
   border-radius: 12px;
 }
