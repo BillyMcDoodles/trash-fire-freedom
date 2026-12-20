@@ -466,3 +466,22 @@ body:has(.about-intro) footer p {
   margin-left: 0;
   text-align: center;
 }
+
+/* REMOVE RED BORDERS FROM CHARACTER PORTRAITS */
+
+.founder-card a,
+.founder-card a:hover {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+}
+
+.founder-card a::before {
+  display: none;
+}
+
+.founder-card a:hover {
+  transform: none;
+}
