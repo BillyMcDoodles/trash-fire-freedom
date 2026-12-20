@@ -451,5 +451,5 @@ footer p {
 /* ABOUT PAGE HEADING SCOOCH */
 
 .about-intro {
-  transform: translateY(-400px);
+  margin-top: -100px;
 }
