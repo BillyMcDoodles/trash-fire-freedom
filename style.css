@@ -433,7 +433,7 @@ footer p {
   flex-wrap: wrap;
   min-height: auto;
   padding: 0 24px 40px;
-  margin-top: -250px;
+  margin-top: 0px;
 }
 
 .founder-card {
