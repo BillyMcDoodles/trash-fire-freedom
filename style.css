@@ -447,3 +447,9 @@ footer p {
   object-fit: cover;
   border-radius: 12px;
 }
+
+/* ABOUT PAGE HEADING SCOOCH */
+
+.about-intro {
+  transform: translateY(-80px);
+}
