@@ -513,7 +513,7 @@ body:has(.about-intro) footer p {
 /* FOUNDER PORTRAIT ALIGNMENT */
 
 .founders {
-  gap: 70px;
+  gap: 20px;
   align-items: flex-start;
 }
 
