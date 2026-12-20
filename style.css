@@ -547,3 +547,16 @@ body:has(.about-intro) footer p {
   line-height: 1.4;
   text-align: center;
 }
+
+/* CHRONICLES PAGE LAYOUT */
+
+.chronicles-page .chronicles-intro {
+  min-height: auto;
+  padding: 40px 32px 25px;
+}
+
+.chronicles-page .chronicles-list {
+  min-height: auto;
+  padding: 0 32px 70px;
+  display: block;
+}
