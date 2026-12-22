@@ -640,3 +640,12 @@ body:has(.about-intro) footer p {
   box-shadow:
     0 0 45px rgba(0, 0, 0, 0.25);
 }
+
+.home-art {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin: 30px auto;
+  border-radius: 12px;
+}
