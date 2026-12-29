@@ -531,8 +531,9 @@ body:has(.about-intro) footer p {
 }
 
 .founder-card img {
-  width: 100px;
-  height: 150px;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .founder-card h3 {
