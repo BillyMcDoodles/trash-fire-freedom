@@ -532,9 +532,11 @@ body:has(.about-intro) footer p {
 
 .founder-card img {
   width: 100px;
-  height: 150px;
-  object-fit: cover;
+  height: auto;
+  max-height: 150px;
+  object-fit: contain;
   display: block;
+  margin: 0 auto;
 }
 
 .founder-card h3 {
