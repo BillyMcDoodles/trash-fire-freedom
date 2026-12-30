@@ -653,3 +653,14 @@ body:has(.about-intro) footer p {
   margin: 30px auto;
   border-radius: 12px;
 }
+
+/* Chronicle artwork */
+
+.chronicle-image {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0 auto 20px;
+  border-radius: 12px;
+}
