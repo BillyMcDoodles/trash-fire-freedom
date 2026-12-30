@@ -677,7 +677,10 @@ body:has(.about-intro) footer p {
   display: block;
   width: 160px;
   height: auto;
-  border-radius: 8px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: none;
 }
 
 .chronicle-text {
