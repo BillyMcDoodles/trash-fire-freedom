@@ -664,3 +664,22 @@ body:has(.about-intro) footer p {
   margin: 0 auto 20px;
   border-radius: 12px;
 }
+
+/* Chronicle entries with thumbnails */
+
+.chronicle-entry {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.chronicle-image {
+  display: block;
+  width: 160px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.chronicle-text {
+  flex: 1;
+}
