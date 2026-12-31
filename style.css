@@ -686,3 +686,17 @@ body:has(.about-intro) footer p {
 .chronicle-text {
   flex: 1;
 }
+
+/* Individual Chronicle story illustrations */
+
+.story-image {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin: 25px auto 35px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: none;
+}
